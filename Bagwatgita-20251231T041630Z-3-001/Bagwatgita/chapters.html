@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagavad Gita Chapters</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="./assets/imgs/bhagavad-gita.webp">
+
+    <style>
+        body {
+            font-family: "Inter", sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #faf5f0;
+            color: #333;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 20px auto;
+            gap: 20px;
+        }
+
+
+
+        .header {
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: -1;
+        }
+
+
+        .header .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+
+        .header .gita {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .header .gita img {
+            width: 30px;
+            height: 30px;
+            object-fit: cover;
+        }
+
+
+        .header .buttons {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: 20px;
+            color: #555;
+        }
+
+        .header .buttons i {
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .header .buttons i:hover {
+            color: #c75b39;
+        }
+
+        .header .lang {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 10px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .header .lang img {
+            width: 20px;
+        }
+
+        .header .btns {
+            background: #c75b39;
+            color: #fff;
+            border: none;
+            padding: 8px 14px;
+            cursor: pointer;
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            font-size: 14px;
+            border-radius: 20px;
+            transition: .25s;
+        }
+
+        .header .btns:hover {
+            background: #a6482f;
+        }
+
+        .main {
+            flex: 3;
+        }
+
+        .sidebar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+
+        .breadcrumb-ui {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .breadcrumb-ui .crumb {
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            background: #f3ede6;
+            color: #333;
+            transition: 0.3s;
+        }
+
+
+        .breadcrumb-ui .crumb.home {
+            background: #fde8dc;
+            color: #c75b39;
+        }
+
+        .breadcrumb-ui .crumb.home:hover {
+            background: #c75b39;
+            color: #fff;
+        }
+
+        .breadcrumb-ui .crumb.active {
+            background: #c75b39;
+            color: #fff;
+            cursor: default;
+        }
+
+        .breadcrumb-ui .arrow {
+            font-size: 18px;
+            color: #999;
+        }
+
+
+        .chapter-title {
+            background: #f3ede6;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .chapter-title h2 {
+            margin: 0 0 5px 0;
+        }
+
+        .chapter-title p {
+            margin: 0;
+            font-style: italic;
+            color: #555;
+        }
+
+        .chapter-discussion {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            line-height: 1.6;
+        }
+
+        .verse {
+            margin-bottom: 20px;
+            background: #fff;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .verse-text {
+            line-height: 1.4reM;
+        }
+
+
+        .verse-number {
+            font-weight: 600;
+            color: #c75b39;
+            margin-bottom: 10px;
+        }
+
+        .verse-translation {
+            font-style: italic;
+            color: #555;
+            margin-top: 10px;
+        }
+
+        .sidebar img {
+            width: 450px;
+            border-radius: 12px;
+        }
+
+        .chapter-nav,
+        .verse-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .chapter-nav button,
+        .verse-buttons button {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            background: #f3ede6;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: 500;
+        }
+
+        .chapter-nav button:hover,
+        .verse-buttons button:hover {
+            background: #e5d9cf;
+        }
+
+        .verse-buttons button {
+            flex: 30%;
+            margin-bottom: 5px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+
+            <div class="gita">
+                <img src="./assets/imgs/bhagavad-gita.webp">
+                <span>Bhagavad Gita</span>
+            </div>
+            <div class="buttons">
+                <button class="btns">
+                    <i class="bi bi-person"></i> Sign In
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="main">
+
+                <div class="breadcrumb-ui">
+                    <a href="index.html" class="crumb home">
+                         Chapters
+                    </a>
+
+                    <span class="arrow">></span>
+
+                    <span class="crumb active" id="crumb">
+                        Chapter 1
+                    </span>
+                </div>
+
+                <div class="chapter-title">
+                    <h2 id="chapterTitle">Chapter 1</h2>
+                    <p><span id="chapterMeaning"></span> • <span id="totalVerses">0</span> Verses</p>
+                </div>
+
+                <div id="chapterDiscussion" class="chapter-discussion">Loading...</div>
+
+                <div id="versesContainer"></div>
+
+            </div>
+
+            <div class="sidebar">
+
+                <img src="../Bagwatgita/assets/imgs/arjun-webp.webp" />
+
+                <div class="chapter-nav">
+                    <button id="prevBtn">&lt; Previous chapter</button>
+                    <button id="nextBtn">Next chapter &gt;</button>
+                </div>
+
+                <div class="verse-buttons" id="verseButtons"></div>
+
+            </div>
+        </div>
+    </main>
+
+    <script>
+        let currentChapter = 1;
+        let allChapters = [];
+
+        const ui = {
+            verses: document.getElementById("versesContainer"),
+            buttons: document.getElementById("verseButtons"),
+            discussion: document.getElementById("chapterDiscussion"),
+            totalVerses: document.getElementById("totalVerses"),
+            title: document.getElementById("chapterTitle"),
+            meaning: document.getElementById("chapterMeaning"),
+            breadcrumb: document.getElementById("crumb"),
+            prevBtn: document.getElementById("prevBtn"),
+            nextBtn: document.getElementById("nextBtn")
+        };
+
+        async function getData(url) {
+            const response = await fetch(url);
+            return response.json();
+        }
+
+        async function initChapters() {
+            allChapters = await getData("https://vedicscriptures.github.io/chapters");
+            loadChapterByNumber(currentChapter);
+        }
+
+        async function loadChapterByNumber(number) {
+            currentChapter = number;
+
+            const chapter = allChapters.find(
+                item => item.chapter_number === currentChapter
+            );
+            if (!chapter) return;
+
+            renderChapterHeader(chapter);
+            await renderVerses(chapter.verses_count);
+            createVerseButtons(chapter.verses_count);
+            updateNavigationButtons();
+        }
+
+        function renderChapterHeader(chapter) {
+            const chapterName = chapter.name_translated || chapter.name || "Unknown";
+
+            ui.totalVerses.textContent = chapter.verses_count;
+            ui.title.textContent = `Chapter ${currentChapter}: ${chapterName}`;
+            ui.meaning.textContent = chapter.name_meaning || "";
+            ui.breadcrumb.textContent = `Chapter ${currentChapter} — ${chapterName}`;
+
+            ui.discussion.textContent =
+                chapter.discussion ||
+                "Shree Krishna expounds on karm yog or the yog of action in this chapter. He explains to Arjun that nobody can remain without action, even for a moment. Bound by their inherent modes of nature, all beings are always engaged in some work. Superior are those who practice karm yog and continue to work diligently to fulfill their responsibilities externally, but internally they are unattached to them. However, the hypocrites display external renunciation but internally dwell upon the objects of their senses. Shree Krishna says that all living beings are an integral part of God’s creation and have roles and responsibilities to fulfill. Vedas prescribe performing yajña to please the celestial gods, who in-return bestow material gains. These yajñas cause rains to fall, which aids in the production of food grains for the sustenance of life on earth. Those who live only for the delight of their senses and do not accept their responsibility in this cycle— are sinful and living in vain. However, Shree Krishna says that when works or prescribed duties are performed as an obligation to God, they are also considered yajña (sacrifice).  He then explains that unlike the rest of humankind, the enlightened souls are not obliged to fulfill their bodily responsibilities. They are situated in knowledge of the self and execute higher responsibilities of the soul.";
+        }
+
+        async function renderVerses(total) {
+            ui.verses.innerHTML = "Loading verses...";
+
+            const verseRequests = Array.from(
+                { length: total },
+                (_, i) =>
+                    getData(
+                        `https://vedicscriptures.github.io/slok/${currentChapter}/${i + 1}`
+                    )
+            );
+
+            const verses = await Promise.all(verseRequests);
+            ui.verses.innerHTML = verses.map(buildVerseHTML).join("");
+        }
+
+        function buildVerseHTML(verse) {
+            const translation =
+                verse.siva?.et ||
+                "Translation not available.";
+
+            return `
+        <div class="verse">
+            <div class="verse-translation">${translation}</div>
+        </div>
+    `;
+        }
+
+        function createVerseButtons(count) {
+            ui.buttons.innerHTML = "";
+
+            for (let i = 1; i <= count; i++) {
+                const btn = document.createElement("button");
+                btn.textContent = i;
+                btn.onclick = () => scrollToVerse(i);
+                ui.buttons.appendChild(btn);
+            }
+        }
+
+        function scrollToVerse(index) {
+            const verses = document.querySelectorAll(".verse");
+            verses[index - 1]?.scrollIntoView({ behavior: "smooth" });
+        }
+
+        function updateNavigationButtons() {
+            ui.prevBtn.disabled = currentChapter === 1;
+            ui.nextBtn.disabled = currentChapter === allChapters.length;
+        }
+
+        ui.prevBtn.onclick = () => {
+            if (currentChapter > 1) {
+                loadChapterByNumber(currentChapter - 1);
+            }
+        };
+
+        ui.nextBtn.onclick = () => {
+            if (currentChapter < allChapters.length) {
+                loadChapterByNumber(currentChapter + 1);
+            }
+        };
+
+        initChapters();
+
+
+    </script>
+
+
+</body>
+
+</html>

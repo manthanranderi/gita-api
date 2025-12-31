@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhagavad Gita - Hindi & Engilsh</title>
+
+  <!-- style.css attachment-->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <!-- bootstrap-file-attachment -->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <!--bootstrap -map- attachment-->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css.map" <!-- bootstrap Icon file attachment -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- font file attachment -->
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <!-- fevicon icon -->
+  <link rel="icon" href="./assets/imgs/bhagavad-gita.webp">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="left">
+        <img src="./assets/imgs/bhagavad-gita.webp">
+        <span>Bhagavad Gita</span>
+      </div>
+      <nav class="nav">
+        <a href="chapters.html">Chapters <i class="bi bi-chevron-down"></i></a>
+        <a href="#">Quotes</a>
+        <a href="#">About Gita</a>
+        <a href="#">Gita AI</a>
+        <a href="#">Donate</a>
+      </nav>
+      <div>
+        <button class="btns">
+          <i class="bi bi-person"></i> Sign In
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!--banner-->
+    <section class="banner">
+      <h1 class="mt-5">Bhagavad Gita in <br>Hindi & English with Audio</h1>
+      <p>Read, study, and practice the eternal wisdom of Lord Krishna's Bhagavad Gita</p>
+      <div class="btn-wrapper mt-5">
+        <button class="btn-primary ">Read now</button>
+        <button>Learn more</button>
+      </div>
+    </section>
+    <!--chapters-->
+    <section class="chapters py">
+      <div class="container">
+
+        <!-- HEADING ROW (FULL WIDTH) -->
+        <div class="row">
+          <div class="col-12">
+            <h2 class="title pt-5 mb-4">Chapters</h2>
+          </div>
+        </div>
+        <!-- CARDS ROW -->
+        <div class="row" id="chapters"></div>
+
+      </div>
+    </section>
+    <!--shlok-->
+    <section>
+      <div class="container my-5">
+        <div class="shloka-section">
+          <div class="row g-0 align-items-center">
+            <div class="col-lg-5 p-5">
+              <h2 class="fw-bold mb-3">Shloka of the Day</h2>
+              <p class="text-muted mb-4">
+                Have the eternal wisdom of the Gita delivered to your inbox each morning
+              </p>
+
+              <form>
+                <div class="mb-3">
+                  <div class="input-group">
+                    <span class="input-group-text bg-transparent">
+                      <i class="bi bi-person"></i>
+                    </span>
+                    <input type="text" class="form-control" placeholder="Your Name">
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <div class="input-group">
+                    <span class="input-group-text bg-transparent">
+                      <i class="bi bi-envelope"></i>
+                    </span>
+                    <input type="email" class="form-control" placeholder="Your Email">
+                  </div>
+                </div>
+
+                <button class="btn-primary "> ✨subscribe</button>
+
+                <p class="small text-muted mt-3">
+                  ✨ Join thousands of seekers on this spiritual journey
+                </p>
+              </form>
+            </div>
+
+            <!-- Right Image -->
+            <div class="col-lg-7 position-relative">
+              <img src="./assets/imgs/banner.webp" alt="Krishna and Arjuna"
+                class="img-fluid w-100 h-100 object-fit-cover">
+
+              <!-- Quote Overlay -->
+              <div class="quote-box text-center">
+                <p class="fst-italic mb-1">
+                  “The mind is restless and difficult to restrain, but it is subdued by practice.”
+                </p>
+                <small class="text-danger fw-semibold">
+                  — Bhagavad Gita 6.35
+                </small>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <!--frequently ask-->
+
+    <section class="py-5">
+      <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-5">
+          <h2 class="faq-title">Frequently Asked Questions</h2>
+          <p class="faq-subtitle">
+            Everything you need to know about the Bhagavad Gita
+          </p>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="accordion" id="faq">
+
+          <!-- 1 -->
+          <div class="accordion-item faq-card mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">
+                How many chapters are in the Bhagavad Gita?
+              </button>
+            </h2>
+            <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+              <div class="accordion-body">
+                The Bhagavad Gita contains 18 chapters with a total of 700 verses (shlokas). It is part of the Indian
+                epic Mahabharata and presents a conversation between Lord Krishna and Arjuna on the battlefield of
+                Kurukshetra.
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 -->
+          <div class="accordion-item faq-card mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">
+                Who wrote the Bhagavad Gita?
+              </button>
+            </h2>
+            <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">
+                The Bhagavad Gita was composed by Sage Ved Vyasa as part of the Mahabharata. It records the sacred
+                dialogue between Lord Sri Krishna and Prince Arjuna before the great war at Kurukshetra.
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 -->
+          <div class="accordion-item faq-card mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q3">
+                What are the benefits of reading the Bhagavad Gita?
+              </button>
+            </h2>
+            <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">
+                Reading the Bhagavad Gita provides guidance on life's most profound questions, teaches the paths of
+                karma yoga (action), bhakti yoga (devotion), and jnana yoga (knowledge), brings peace of mind, and helps
+                lead a purposeful life aligned with dharma (righteousness).
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div class="accordion-item faq-card mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q4">
+                Is the Bhagavad Gita available with commentaries?
+              </button>
+            </h2>
+            <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">
+                Yes, BhagavadGita.com provides the complete Bhagavad Gita with authentic commentaries from 20+ revered
+                scholars including Adi Shankaracharya, Ramanujacharya, Madhvacharya, Swami Sivananda, and many other
+                traditional and modern commentators. Multiple translations are available in Hindi, English, and
+                Sanskrit.
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div class="accordion-item faq-card mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q5">
+                Can I read Bhagavad Gita in Hindi and English?
+              </button>
+            </h2>
+            <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">
+                Yes, BhagavadGita.com offers complete Bhagavad Gita in both Hindi and English languages. You can read
+                all 700 verses with translations, transliterations, and word-by-word meanings in both languages along
+                with Sanskrit originals.
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div class="accordion-item faq-card mb-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q6">
+                What is the main message of the Bhagavad Gita?
+              </button>
+            </h2>
+            <div id="q6" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">
+                The main message of the Bhagavad Gita is to perform one's duty (dharma) without attachment to results,
+                practice devotion to God, and understand the eternal nature of the soul. It teaches about karma yoga,
+                bhakti yoga, jnana yoga, and the path to moksha (liberation).
+              </div>
+            </div>
+          </div>
+
+          <!-- 7 -->
+          <div class="accordion-item faq-card">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q7">
+                What are the different yogas explained in Bhagavad Gita?
+              </button>
+            </h2>
+            <div id="q7" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">
+                The Bhagavad Gita explains three main yogas: Karma Yoga (path of selfless action), Bhakti Yoga (path of
+                devotion), and Jnana Yoga (path of knowledge). It also discusses Dhyana Yoga (meditation), Raja Yoga,
+                and other spiritual practices for self-realization and moksha.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <!--footer-->
+  <footer>
+    <div class="container">
+      <div class="row" style="border-bottom:1px solid #dad9d4 ;">
+        <div class="col-3 footerlogo mt-5">
+          <a class="navbar-brand" href="#">
+            <img src="./assets/imgs/bhagavad-gita.webp" class="me-2" alt="img"> Bhagavad Gita</a>
+          <span class="fs-6 footerspan">Ancient wisdom for modern life</span>
+          <div class="icons mt-2">
+            <a href="#"> <i class="bi bi-facebook me-3"></i></a>
+            <a href="#"><i class="bi bi-twitter-x me-3"></i></a>
+            <a href="#"><i class="bi bi-github me-3"></i></a>
+          </div>
+        </div>
+        <div class="col-3 mt-5 mb-5 footerdetail">
+          <h4>Quick Links</h4>
+          <li><a href="#">Mobile App</a></li>
+          <li class="mt-1"><a href="#">Gita AI</a></li>
+          <li class="mt-1"><a href="#">Quotes</a></li>
+          <li class="mt-1"><a href="#">Donate</a></li>
+        </div>
+        <div class="col-3 mt-5 footerdetail">
+          <h4>Resources</h4>
+          <li class="mt-1"><a href="#"> About Gita</a></li>
+          <li class="mt-1"><a href="#"> Characters</a></li>
+          <li class="mt-1"><a href="#">Acknowledgements</a></li>
+          <li class="mt-1"><a href="#">API</a></li>
+        </div>
+        <div class="col-3 mt-5 footerdetail ">
+          <h4>Legal & Contact</h4>
+          <li class="mt-1"><a href="#">Privacy</a></li>
+          <li class="mt-1"><a href="#">Terms</a></li>
+          <li class="mt-1"><a href="#">Copyright</a></li>
+          <li class="mt-1"><a href="#">Contact Us</a></li>
+        </div>
+      </div>
+      <div class="footer-bottom pb-5 pt-4 d-flex justify-content-between align-items-center">
+        <div class="store">
+          <p class="pt-3">© 2025 Copyright:<a href="https://vedvyas.org/"> Ved Vyas Foundation.</a> All rights reserved.
+          </p>
+        </div>
+        <div class="playstore ">
+          <a href="https://play.google.com/store/apps/details?id=com.gitainitiative.bhagavadgita"><img
+              src="./assets/imgs/play-store-img.svg" alt=""></a>
+          <a href="https://apps.apple.com/us/app/bhagavad-gita-hindi-english/id1602895635"><img
+              src="./assets/imgs/app-store-img.svg" alt=""></a>
+        </div>
+      </div>
+
+      </a>
+    </div>
+  </footer>
+
+  <script src="./assets/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/script/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+
+</html>
